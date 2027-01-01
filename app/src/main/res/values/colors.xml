@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Soothing matte botanical/stationery palette -->
+    <color name="bg_canvas">#F6F5F1</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_muted">#ECEAE3</color>
+    <color name="stroke_subtle">#DEDBD2</color>
+
+    <color name="text_primary">#262C28</color>
+    <color name="text_secondary">#4C5750</color>
+    <color name="text_muted">#7A827C</color>
+
+    <color name="accent_sage">#556F5D</color>
+    <color name="accent_sage_soft">#E1E8E2</color>
+    <color name="accent_on_sage">#FFFFFF</color>
+
+    <color name="priority_high">#A95B4A</color>
+    <color name="checkbox_stroke">#879089</color>
+    <color name="scrim_overlay">#99181C19</color>
+    <color name="white">#FFFFFF</color>
+</resources>

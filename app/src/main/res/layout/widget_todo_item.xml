@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetItemRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:minHeight="38dp"
+    android:orientation="horizontal"
+    android:paddingTop="5dp"
+    android:paddingEnd="6dp"
+    android:paddingBottom="5dp">
+
+    <ImageView
+        android:id="@+id/widgetItemCheck"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:contentDescription="Toggle task"
+        android:src="@drawable/ic_check_circle_outline" />
+
+    <TextView
+        android:id="@+id/widgetItemTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="#242D27"
+        android:textSize="13sp" />
+
+    <ImageView
+        android:id="@+id/widgetItemPriority"
+        android:layout_width="7dp"
+        android:layout_height="7dp"
+        android:layout_marginStart="6dp"
+        android:contentDescription="High priority"
+        android:src="@drawable/ic_dot"
+        android:visibility="gone" />
+
+</LinearLayout>

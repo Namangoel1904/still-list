@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StillList</string>
+    <string name="widget_name">StillList Tasks</string>
+    <string name="widget_description">View, check off, and add tasks straight from your home screen while syncing your wallpaper.</string>
+
+    <string name="tab_tasks">Tasks</string>
+    <string name="tab_wallpaper">Wallpaper</string>
+
+    <string name="quick_add_hint">Add a calm focus task…</string>
+    <string name="heading_hint">Heading (e.g. TODAY\'S FOCUS)</string>
+    <string name="edit_task_title">Edit task</string>
+    <string name="quick_add_title">Quick add task</string>
+    <string name="error_empty_task">Please enter a task</string>
+
+    <string name="save">Save</string>
+    <string name="add">Add</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="clear_done">Clear done</string>
+    <string name="apply_wallpaper">Apply Wallpaper Now</string>
+    <string name="applying_wallpaper">Applying…</string>
+    <string name="custom_photo">Use own photo</string>
+
+    <string name="battery_note_title">Zero-drain static wallpaper</string>
+    <string name="battery_note_body">StillList never runs a live wallpaper or background timer. It renders a single image only when you change a task—using virtually 0% battery on older devices.</string>
+    <string name="empty_tasks_title">Nothing pressing today</string>
+    <string name="empty_tasks_sub">Add your top focus items below and they will appear calmly on your wallpaper.</string>
+    <string name="widget_empty">All clear. Tap + to add a task.</string>
+</resources>

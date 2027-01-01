@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_canvas">#151816</color>
+    <color name="surface_card">#1E2320</color>
+    <color name="surface_muted">#272D29</color>
+    <color name="stroke_subtle">#343C37</color>
+
+    <color name="text_primary">#EAECE9</color>
+    <color name="text_secondary">#C2C8C3</color>
+    <color name="text_muted">#8A938D</color>
+
+    <color name="accent_sage">#8BA895</color>
+    <color name="accent_sage_soft">#26332B</color>
+    <color name="accent_on_sage">#151A17</color>
+
+    <color name="priority_high">#D18776</color>
+    <color name="checkbox_stroke">#78827B</color>
+    <color name="scrim_overlay">#B30A0C0B</color>
+    <color name="white">#FFFFFF</color>
+</resources>

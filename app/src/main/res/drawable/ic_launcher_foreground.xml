@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist serene checklist card emblem -->
+    <path
+        android:fillColor="#FFF5F3ED"
+        android:pathData="M34,27h40a6,6 0 0,1 6,6v42a6,6 0 0,1 -6,6H34a6,6 0 0,1 -6,-6V33a6,6 0 0,1 6,-6z" />
+    <!-- Top checked line -->
+    <path
+        android:fillColor="#FF4F6656"
+        android:pathData="M41.5,41a4.5,4.5 0 1,0 0,9a4.5,4.5 0 1,0 0,-9z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39.3,45.5l1.5,1.5l3,-3.2"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFF5F3ED"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M51,45.5h20"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FF8FA094"
+        android:strokeLineCap="round" />
+    <!-- Middle unchecked line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41.5,53.5a4,4 0 1,0 0,8a4,4 0 1,0 0,-8z"
+        android:strokeWidth="2"
+        android:strokeColor="#FF4F6656" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M51,57.5h17"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FF3B4A40"
+        android:strokeLineCap="round" />
+    <!-- Bottom unchecked line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41.5,65.5a4,4 0 1,0 0,8a4,4 0 1,0 0,-8z"
+        android:strokeWidth="2"
+        android:strokeColor="#FF4F6656" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M51,69.5h13"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FF3B4A40"
+        android:strokeLineCap="round" />
+</vector>
